@@ -1,0 +1,9 @@
+{
+  "name": "SafeHer - Smart Women Safety System",
+  "description": "A comprehensive high-fidelity safety platform featuring SOS triggers, live tracking, and trusted contact management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

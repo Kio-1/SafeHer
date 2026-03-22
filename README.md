@@ -1,9 +1,10 @@
-#**Url** - https://ai.studio/apps/43f3c8da-cabf-4079-8274-16f59110ace0?fullscreenApplet=true
 # SafeHer - Smart Women Safety System
 
 SafeHer is a comprehensive, high-fidelity safety platform designed to provide immediate assistance and peace of mind. Built with a focus on speed and reliability, it features advanced SOS triggers, live tracking capabilities, and robust trusted contact management.
 
-## 🚀 Key Features
+#**Url** - https://ai.studio/apps/43f3c8da-cabf-4079-8274-16f59110ace0?fullscreenApplet=true
+
+## Key Features
 
 - **Global SOS Trigger**: A one-tap emergency button with a 3-second countdown to prevent accidental triggers.
 - **Targeted SOS**: Send immediate alerts and live location specifically to individual trusted contacts.
@@ -15,7 +16,7 @@ SafeHer is a comprehensive, high-fidelity safety platform designed to provide im
   - **Sensitivity Control**: Adjustable detection levels for motion-based triggers.
 - **Privacy First**: Local authentication and secure data handling for user safety.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend**: [React 19](https://react.dev/)
 - **Language**: [TypeScript](https://www.typescriptlang.org/)
@@ -23,7 +24,7 @@ SafeHer is a comprehensive, high-fidelity safety platform designed to provide im
 - **Icons**: [Lucide React](https://lucide.dev/)
 - **Build Tool**: [Vite](https://vitejs.dev/)
 
-## 📦 Installation & Setup
+## Installation & Setup
 
 To run this project locally, follow these steps:
 
@@ -48,17 +49,17 @@ To run this project locally, follow these steps:
    npm run build
    ```
 
-## 🛡️ Permissions Required
+## Permissions Required
 
 The application requests the following permissions to function effectively:
 - **Geolocation**: For real-time location sharing during emergencies.
 - **Camera**: For cloud video recording (if enabled).
 - **Microphone**: For audio monitoring during SOS events.
 
-## 👥 Team
+## Team
 
 Developed by **Team FMBY**
-📍 **JIIT Noida**
+**JIIT Noida**
 
 ---
 
